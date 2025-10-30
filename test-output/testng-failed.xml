@@ -3,13 +3,6 @@
 <suite name="Failed suite [Ajio Automation Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Ajio End-to-End Tests(failed)">
     <classes>
-      <class name="com.ajio.tests.CheckoutAjio">
-        <methods>
-          <include name="flushReport"/>
-          <include name="setupReport"/>
-          <include name="checkoutFlowTest"/>
-        </methods>
-      </class> <!-- com.ajio.tests.CheckoutAjio -->
       <class name="com.ajio.tests.CartQuantityAjio">
         <methods>
           <include name="flushReport"/>
@@ -17,6 +10,13 @@
           <include name="increaseQuantityInCart"/>
         </methods>
       </class> <!-- com.ajio.tests.CartQuantityAjio -->
+      <class name="com.ajio.tests.CheckoutAjio">
+        <methods>
+          <include name="flushReport"/>
+          <include name="setupReport"/>
+          <include name="checkoutFlowTest"/>
+        </methods>
+      </class> <!-- com.ajio.tests.CheckoutAjio -->
     </classes>
   </test> <!-- Ajio End-to-End Tests(failed) -->
 </suite> <!-- Failed suite [Ajio Automation Suite] -->

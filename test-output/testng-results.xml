@@ -2,32 +2,32 @@
 <testng-results ignored="12" total="19" passed="5" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-24T20:48:35 IST" name="Ajio Automation Suite" finished-at="2025-10-24T20:51:41 IST" duration-ms="185569">
+  <suite started-at="2025-10-29T10:39:09 IST" name="Ajio Automation Suite" finished-at="2025-10-29T10:42:36 IST" duration-ms="206663">
     <groups>
     </groups>
-    <test started-at="2025-10-24T20:48:35 IST" name="Ajio End-to-End Tests" finished-at="2025-10-24T20:51:41 IST" duration-ms="185569">
+    <test started-at="2025-10-29T10:39:09 IST" name="Ajio End-to-End Tests" finished-at="2025-10-29T10:42:36 IST" duration-ms="206663">
       <class name="com.ajio.tests.LoginAjio">
-        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.ajio.tests.LoginAjio@26794848]" started-at="2025-10-24T20:48:27 IST" name="setupReport" finished-at="2025-10-24T20:48:35 IST" duration-ms="8280" status="PASS">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.ajio.tests.LoginAjio@31190526]" started-at="2025-10-29T10:38:53 IST" name="setupReport" finished-at="2025-10-29T10:39:09 IST" duration-ms="15911" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupReport -->
-        <test-method signature="loginWithValidPhoneNumber()[pri:0, instance:com.ajio.tests.LoginAjio@26794848]" started-at="2025-10-24T20:48:35 IST" name="loginWithValidPhoneNumber" finished-at="2025-10-24T20:48:56 IST" duration-ms="20724" status="PASS">
+        <test-method signature="loginWithValidPhoneNumber()[pri:0, instance:com.ajio.tests.LoginAjio@31190526]" started-at="2025-10-29T10:39:09 IST" name="loginWithValidPhoneNumber" finished-at="2025-10-29T10:39:44 IST" duration-ms="35403" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginWithValidPhoneNumber -->
-        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.ajio.tests.LoginAjio@26794848]" started-at="2025-10-24T20:51:41 IST" name="flushReport" finished-at="2025-10-24T20:51:53 IST" duration-ms="12243" status="PASS">
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.ajio.tests.LoginAjio@31190526]" started-at="2025-10-29T10:42:36 IST" name="flushReport" finished-at="2025-10-29T10:42:47 IST" duration-ms="11547" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flushReport -->
       </class> <!-- com.ajio.tests.LoginAjio -->
       <class name="com.ajio.tests.SearchAjio">
-        <test-method signature="searchForProduct()[pri:0, instance:com.ajio.tests.SearchAjio@55fe41ea]" started-at="2025-10-24T20:48:56 IST" name="searchForProduct" finished-at="2025-10-24T20:49:19 IST" duration-ms="23225" status="PASS">
+        <test-method signature="searchForProduct()[pri:0, instance:com.ajio.tests.SearchAjio@5bda8e08]" started-at="2025-10-29T10:39:44 IST" name="searchForProduct" finished-at="2025-10-29T10:40:03 IST" duration-ms="18901" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchForProduct -->
       </class> <!-- com.ajio.tests.SearchAjio -->
       <class name="com.ajio.tests.CheckoutAjio">
-        <test-method signature="checkoutFlowTest()[pri:0, instance:com.ajio.tests.CheckoutAjio@24269709]" started-at="2025-10-24T20:51:10 IST" name="checkoutFlowTest" finished-at="2025-10-24T20:51:41 IST" duration-ms="31114" status="FAIL">
+        <test-method signature="checkoutFlowTest()[pri:0, instance:com.ajio.tests.CheckoutAjio@179ece50]" started-at="2025-10-29T10:42:00 IST" name="checkoutFlowTest" finished-at="2025-10-29T10:42:36 IST" duration-ms="35210" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Checkout flow interrupted by login requirement.]]>
@@ -70,7 +70,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- checkoutFlowTest -->
       </class> <!-- com.ajio.tests.CheckoutAjio -->
       <class name="com.ajio.tests.CartQuantityAjio">
-        <test-method signature="increaseQuantityInCart()[pri:0, instance:com.ajio.tests.CartQuantityAjio@1ce24091]" started-at="2025-10-24T20:49:40 IST" name="increaseQuantityInCart" finished-at="2025-10-24T20:50:01 IST" duration-ms="21057" status="FAIL">
+        <test-method signature="increaseQuantityInCart()[pri:0, instance:com.ajio.tests.CartQuantityAjio@185a6e9]" started-at="2025-10-29T10:40:26 IST" name="increaseQuantityInCart" finished-at="2025-10-29T10:40:47 IST" duration-ms="20316" status="FAIL">
           <exception class="java.lang.RuntimeException">
             <message>
               <![CDATA[❌ Quantity increase failed.]]>
@@ -112,19 +112,19 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- increaseQuantityInCart -->
       </class> <!-- com.ajio.tests.CartQuantityAjio -->
       <class name="com.ajio.tests.RemoveFromCartAjio">
-        <test-method signature="removeProductFromCart()[pri:0, instance:com.ajio.tests.RemoveFromCartAjio@5dda768f]" started-at="2025-10-24T20:50:01 IST" name="removeProductFromCart" finished-at="2025-10-24T20:50:31 IST" duration-ms="29722" status="PASS">
+        <test-method signature="removeProductFromCart()[pri:0, instance:com.ajio.tests.RemoveFromCartAjio@6f03482]" started-at="2025-10-29T10:40:47 IST" name="removeProductFromCart" finished-at="2025-10-29T10:41:19 IST" duration-ms="31984" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- removeProductFromCart -->
       </class> <!-- com.ajio.tests.RemoveFromCartAjio -->
       <class name="com.ajio.tests.WishlistAjio">
-        <test-method signature="addProductToWishlist()[pri:0, instance:com.ajio.tests.WishlistAjio@7a8c8dcf]" started-at="2025-10-24T20:50:31 IST" name="addProductToWishlist" finished-at="2025-10-24T20:51:10 IST" duration-ms="39319" status="PASS">
+        <test-method signature="addProductToWishlist()[pri:0, instance:com.ajio.tests.WishlistAjio@9d5509a]" started-at="2025-10-29T10:41:19 IST" name="addProductToWishlist" finished-at="2025-10-29T10:42:00 IST" duration-ms="41838" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProductToWishlist -->
       </class> <!-- com.ajio.tests.WishlistAjio -->
       <class name="com.ajio.tests.AddToCartAjio">
-        <test-method signature="addProductToCart()[pri:0, instance:com.ajio.tests.AddToCartAjio@fbd1f6]" started-at="2025-10-24T20:49:19 IST" name="addProductToCart" finished-at="2025-10-24T20:49:40 IST" duration-ms="20295" status="PASS">
+        <test-method signature="addProductToCart()[pri:0, instance:com.ajio.tests.AddToCartAjio@1e800aaa]" started-at="2025-10-29T10:40:03 IST" name="addProductToCart" finished-at="2025-10-29T10:40:26 IST" duration-ms="22895" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProductToCart -->
